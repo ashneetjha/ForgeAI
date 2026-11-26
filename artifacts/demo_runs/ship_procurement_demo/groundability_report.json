@@ -1,0 +1,109 @@
+{
+  "overall_groundability_score": 0.683,
+  "topics": [
+    {
+      "topic": "Spare parts availability",
+      "status": "supported",
+      "coverage_score": 1.0,
+      "supporting_documents": [
+        "Technical_Specifications_Manual.pdf",
+        "Approved_Suppliers_Directory.pdf"
+      ],
+      "supporting_chunk_ids": [
+        "doc_02_3444c7e9_p1_c1",
+        "doc_01_c1c0e8a9_p2_c1",
+        "doc_01_c1c0e8a9_p1_c1"
+      ],
+      "evidence_excerpt": "Marine Engineering — Critical Spare Parts Technical\nSpecification Manual (Rev 4.2)\n1. Propulsion & Fuel Injection Specifications\nSP-1001 (Main Engine Fuel Injector Valve): Rated opening pressure 850 bar, maximum nozzle t",
+      "notes": "Well-grounded across 2 document(s) (3 relevant chunks)."
+    },
+    {
+      "topic": "Technical specifications verification",
+      "status": "supported",
+      "coverage_score": 1.0,
+      "supporting_documents": [
+        "Technical_Specifications_Manual.pdf"
+      ],
+      "supporting_chunk_ids": [
+        "doc_02_3444c7e9_p1_c1",
+        "doc_02_3444c7e9_p2_c1",
+        "doc_02_3444c7e9_p1_c2"
+      ],
+      "evidence_excerpt": "Marine Engineering — Critical Spare Parts Technical\nSpecification Manual (Rev 4.2)\n1. Propulsion & Fuel Injection Specifications\nSP-1001 (Main Engine Fuel Injector Valve): Rated opening pressure 850 bar, maximum nozzle t",
+      "notes": "Well-grounded across 1 document(s) (3 relevant chunks)."
+    },
+    {
+      "topic": "Order cost calculation",
+      "status": "unsupported",
+      "coverage_score": 0.084,
+      "supporting_documents": [],
+      "supporting_chunk_ids": [],
+      "evidence_excerpt": "",
+      "notes": "Insufficient or missing evidence in uploaded documents. Must be moved to refusal scope."
+    },
+    {
+      "topic": "Supplier certifications",
+      "status": "partially_supported",
+      "coverage_score": 1.0,
+      "supporting_documents": [
+        "Approved_Suppliers_Directory.pdf"
+      ],
+      "supporting_chunk_ids": [
+        "doc_01_c1c0e8a9_p2_c2"
+      ],
+      "evidence_excerpt": "t use 24-hour emergency dispatch.\nCompliance Boundary: Procurement assistants may quote catalogue prices, compute totals/discounts,\nand verify supplier certifications, but CANNOT execute purchase orders, wire payments, o",
+      "notes": "Limited evidence found; agent should answer conservatively and refuse unverified sub-details."
+    },
+    {
+      "topic": "Bulk discounts",
+      "status": "supported",
+      "coverage_score": 1.0,
+      "supporting_documents": [
+        "Approved_Suppliers_Directory.pdf",
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_chunk_ids": [
+        "doc_01_c1c0e8a9_p2_c1",
+        "doc_01_c1c0e8a9_p2_c2",
+        "doc_03_9bab07c6_p2_c3"
+      ],
+      "evidence_excerpt": "3. Volume Discounts, Emergency Dispatch & Procurement Rules\nVolume Pricing Tiers: Approved suppliers grant an 8% bulk discount on single-SKU orders of 10 to 24\nunits, and a 12% bulk discount on orders of 25 or more units",
+      "notes": "Well-grounded across 2 document(s) (5 relevant chunks)."
+    },
+    {
+      "topic": "Warranty terms",
+      "status": "contradictory",
+      "coverage_score": 1.0,
+      "supporting_documents": [
+        "Approved_Suppliers_Directory.pdf"
+      ],
+      "supporting_chunk_ids": [
+        "doc_01_c1c0e8a9_p1_c3",
+        "doc_01_c1c0e8a9_p1_c1",
+        "doc_01_c1c0e8a9_p1_c2"
+      ],
+      "evidence_excerpt": "g TurboTech GmbH (Hamburg): Certified DNV & Germanischer Lloyd. OEM-grade\nturbocharger cartridge kits, Nimonic exhaust valve spindles, and boiler flame sensors. Standard warranty:\n24 months. Payment terms: Net 45.",
+      "notes": "Supporting passages exist, but conflicting numeric/policy statements were detected across sources."
+    }
+  ],
+  "supported_topics": [
+    "Spare parts availability",
+    "Technical specifications verification",
+    "Bulk discounts"
+  ],
+  "partially_supported_topics": [
+    "Supplier certifications",
+    "Warranty terms"
+  ],
+  "unsupported_topics": [
+    "Order cost calculation"
+  ],
+  "contradictions_detected": [
+    "Conflicting values detected for 'warranty': 18 (Approved_Suppliers_Directory.pdf p.1); 24 (Approved_Suppliers_Directory.pdf p.1); 12 (Approved_Suppliers_Directory.pdf p.1)."
+  ],
+  "prompt_injection_findings": [],
+  "recommendations": [
+    "Explicitly refuse unsupported topic(s): Order cost calculation — never hallucinate coverage.",
+    "Instruct the runtime agent to disclose conflicting source clauses and cite both documents."
+  ]
+}

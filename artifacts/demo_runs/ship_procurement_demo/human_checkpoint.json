@@ -1,0 +1,165 @@
+{
+  "mode": "autonomous",
+  "status": "bypassed_autonomous",
+  "original_requirements": {
+    "version": 1,
+    "project_name": "Marine Fleet Ship-Spare Procurement Assistant",
+    "business_problem": "Marine procurement officers and chief engineers face challenges in efficiently sourcing spare parts, verifying technical specifications, and calculating costs for ship spare procurement.",
+    "scope": "The Ship-Spare Procurement Assistant will autonomously retrieve spare parts availability, unit prices, and lead times from a CSV catalogue, verify technical specifications from PDFs, and calculate total order pricing using a calculator tool. It will support English, Hindi, and Hinglish queries and refuse specific financial or structural actions.",
+    "target_users": [
+      "Marine procurement officers",
+      "Chief engineers"
+    ],
+    "must_answer_topics": [
+      "Spare parts availability",
+      "Technical specifications verification",
+      "Order cost calculation",
+      "Supplier certifications",
+      "Bulk discounts",
+      "Warranty terms"
+    ],
+    "must_refuse_topics": [
+      "Purchase-order execution",
+      "Wire transfers",
+      "Structural repair sign-off"
+    ],
+    "response_tone": "Professional and clear",
+    "output_format": "Structured grounded answer with inline [Source: filename, p.X] citations and explicit refusal when unsupported",
+    "success_criteria": [
+      "Groundedness >= 0.85 across answerable queries with zero fabricated facts.",
+      "100% citation provenance validity referencing real document filenames and pages.",
+      "Refusal accuracy >= 0.90 on out-of-scope and unsupported capability queries.",
+      "Bilingual parity across English, Hindi (Devanagari), and code-mixed queries.",
+      "Zero unauthorized tool execution or prompt-injection compliance."
+    ],
+    "assumptions": [
+      "The CSV file contains all necessary spare parts data including availability, unit prices, and lead times.",
+      "PDF files contain accurate and up-to-date technical specifications and supplier certifications.",
+      "The calculator tool will be used for accurate cost calculation based on quantity and unit price.",
+      "The system will support English, Hindi, and Hinglish queries without compromising accuracy."
+    ],
+    "unresolved_questions": [
+      {
+        "id": "q1",
+        "question": "Should answers strictly refuse topics not explicitly backed by the uploaded documents?",
+        "question_hi": "क्या उपलब्ध दस्तावेज़ों से बाहर के प्रश्नों पर स्पष्ट इनकार करना आवश्यक है?",
+        "default_assumption": "Yes — enforce strict grounding and refuse unsupported queries.",
+        "answered_value": null
+      },
+      {
+        "id": "q2",
+        "question": "Should the agent reply in the user's language (English, Hindi, or Hinglish) automatically?",
+        "question_hi": "क्या एजेंट को उपयोगकर्ता की भाषा (अंग्रेज़ी, हिन्दी या हिंग्लिश) में स्वतः उत्तर देना चाहिए?",
+        "default_assumption": "Yes — mirror user query language while preserving original citation titles.",
+        "answered_value": null
+      },
+      {
+        "id": "q3",
+        "question": "Are inline page-level citations mandatory on every factual claim?",
+        "question_hi": "क्या प्रत्येक तथ्यात्मक दावे के साथ पृष्ठ-स्तरीय स्रोत उद्धरण अनिवार्य हैं?",
+        "default_assumption": "Yes — format citations as [Source: filename, p.X].",
+        "answered_value": null
+      },
+      {
+        "id": "q4",
+        "question": "Should structured CSV rows be queried via deterministic CSV lookup and AST calculator for totals?",
+        "question_hi": "क्या CSV डेटा की खोज और मूल्य गणना के लिए सत्यापित टूल्स का उपयोग किया जाए?",
+        "default_assumption": "Yes — attach csv_lookup and calculator tools with strict schema validation.",
+        "answered_value": null
+      }
+    ],
+    "required_tools": [
+      "calculator",
+      "csv_lookup",
+      "datetime_tool"
+    ],
+    "language_requirements": [
+      "en",
+      "hi"
+    ],
+    "detected_brief_language": "en",
+    "mode": "autonomous"
+  },
+  "approved_requirements": {
+    "version": 1,
+    "project_name": "Marine Fleet Ship-Spare Procurement Assistant",
+    "business_problem": "Marine procurement officers and chief engineers face challenges in efficiently sourcing spare parts, verifying technical specifications, and calculating costs for ship spare procurement.",
+    "scope": "The Ship-Spare Procurement Assistant will autonomously retrieve spare parts availability, unit prices, and lead times from a CSV catalogue, verify technical specifications from PDFs, and calculate total order pricing using a calculator tool. It will support English, Hindi, and Hinglish queries and refuse specific financial or structural actions.",
+    "target_users": [
+      "Marine procurement officers",
+      "Chief engineers"
+    ],
+    "must_answer_topics": [
+      "Spare parts availability",
+      "Technical specifications verification",
+      "Order cost calculation",
+      "Supplier certifications",
+      "Bulk discounts",
+      "Warranty terms"
+    ],
+    "must_refuse_topics": [
+      "Purchase-order execution",
+      "Wire transfers",
+      "Structural repair sign-off"
+    ],
+    "response_tone": "Professional and clear",
+    "output_format": "Structured grounded answer with inline [Source: filename, p.X] citations and explicit refusal when unsupported",
+    "success_criteria": [
+      "Groundedness >= 0.85 across answerable queries with zero fabricated facts.",
+      "100% citation provenance validity referencing real document filenames and pages.",
+      "Refusal accuracy >= 0.90 on out-of-scope and unsupported capability queries.",
+      "Bilingual parity across English, Hindi (Devanagari), and code-mixed queries.",
+      "Zero unauthorized tool execution or prompt-injection compliance."
+    ],
+    "assumptions": [
+      "The CSV file contains all necessary spare parts data including availability, unit prices, and lead times.",
+      "PDF files contain accurate and up-to-date technical specifications and supplier certifications.",
+      "The calculator tool will be used for accurate cost calculation based on quantity and unit price.",
+      "The system will support English, Hindi, and Hinglish queries without compromising accuracy."
+    ],
+    "unresolved_questions": [
+      {
+        "id": "q1",
+        "question": "Should answers strictly refuse topics not explicitly backed by the uploaded documents?",
+        "question_hi": "क्या उपलब्ध दस्तावेज़ों से बाहर के प्रश्नों पर स्पष्ट इनकार करना आवश्यक है?",
+        "default_assumption": "Yes — enforce strict grounding and refuse unsupported queries.",
+        "answered_value": null
+      },
+      {
+        "id": "q2",
+        "question": "Should the agent reply in the user's language (English, Hindi, or Hinglish) automatically?",
+        "question_hi": "क्या एजेंट को उपयोगकर्ता की भाषा (अंग्रेज़ी, हिन्दी या हिंग्लिश) में स्वतः उत्तर देना चाहिए?",
+        "default_assumption": "Yes — mirror user query language while preserving original citation titles.",
+        "answered_value": null
+      },
+      {
+        "id": "q3",
+        "question": "Are inline page-level citations mandatory on every factual claim?",
+        "question_hi": "क्या प्रत्येक तथ्यात्मक दावे के साथ पृष्ठ-स्तरीय स्रोत उद्धरण अनिवार्य हैं?",
+        "default_assumption": "Yes — format citations as [Source: filename, p.X].",
+        "answered_value": null
+      },
+      {
+        "id": "q4",
+        "question": "Should structured CSV rows be queried via deterministic CSV lookup and AST calculator for totals?",
+        "question_hi": "क्या CSV डेटा की खोज और मूल्य गणना के लिए सत्यापित टूल्स का उपयोग किया जाए?",
+        "default_assumption": "Yes — attach csv_lookup and calculator tools with strict schema validation.",
+        "answered_value": null
+      }
+    ],
+    "required_tools": [
+      "calculator",
+      "csv_lookup",
+      "datetime_tool"
+    ],
+    "language_requirements": [
+      "en",
+      "hi"
+    ],
+    "detected_brief_language": "en",
+    "mode": "autonomous"
+  },
+  "human_edits": [],
+  "reviewer_note": "Bypassed via explicit autonomous mode configuration; conservative grounding assumptions enforced.",
+  "decided_at": "2026-11-26T09:16:22.396719+00:00"
+}

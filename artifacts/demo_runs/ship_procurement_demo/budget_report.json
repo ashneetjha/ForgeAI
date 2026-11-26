@@ -1,0 +1,434 @@
+{
+  "config": {
+    "max_llm_calls": 85,
+    "max_estimated_tokens": 200000,
+    "max_iterations": 3,
+    "min_improvement_delta": 0.015,
+    "target_overall_score": 0.95,
+    "max_runtime_seconds": 600
+  },
+  "llm_calls_used": 40,
+  "estimated_input_tokens": 35821,
+  "estimated_output_tokens": 6547,
+  "actual_tokens_reported": 56532,
+  "tokens_are_estimates": false,
+  "total_model_latency_ms": 604825.77,
+  "total_execution_seconds": 605.678,
+  "optimization_iterations_used": 0,
+  "estimated_api_cost_usd": 0.0,
+  "cost_label": "Estimated $0.00 (local Ollama inference; token counts are estimates unless reported)",
+  "early_stopped": true,
+  "stop_reason": "All evaluation cases passed; zero failures remaining.",
+  "events": [
+    {
+      "timestamp": "2026-11-26T09:16:22.357663+00:00",
+      "stage": "INTAKE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 306,
+      "output_tokens_delta": 420,
+      "latency_ms": 18117.87,
+      "note": "Agent A requirements synthesis"
+    },
+    {
+      "timestamp": "2026-11-26T09:16:32.970889+00:00",
+      "stage": "EVAL_TOURNAMENT_CAL_CAND_STRICT_EVIDENCE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 719,
+      "output_tokens_delta": 161,
+      "latency_ms": 10542.76,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:16:49.432692+00:00",
+      "stage": "EVAL_TOURNAMENT_CAL_CAND_STRICT_EVIDENCE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 965,
+      "output_tokens_delta": 204,
+      "latency_ms": 16441.2,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:17:04.803461+00:00",
+      "stage": "EVAL_TOURNAMENT_CAL_CAND_STRICT_EVIDENCE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 879,
+      "output_tokens_delta": 173,
+      "latency_ms": 15352.32,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:17:18.606921+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_STRICT_EVIDENCE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 758,
+      "output_tokens_delta": 170,
+      "latency_ms": 13779.2,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:17:26.079859+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_STRICT_EVIDENCE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 901,
+      "output_tokens_delta": 88,
+      "latency_ms": 7448.68,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:17:45.106790+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_STRICT_EVIDENCE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 1381,
+      "output_tokens_delta": 209,
+      "latency_ms": 19009.16,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:17:53.944820+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_STRICT_EVIDENCE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 919,
+      "output_tokens_delta": 143,
+      "latency_ms": 8825.17,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:18:18.590043+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_STRICT_EVIDENCE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 656,
+      "output_tokens_delta": 134,
+      "latency_ms": 24632.52,
+      "note": "Runtime answer (hi)"
+    },
+    {
+      "timestamp": "2026-11-26T09:18:43.786062+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_STRICT_EVIDENCE",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 1043,
+      "output_tokens_delta": 122,
+      "latency_ms": 25181.34,
+      "note": "Runtime answer (hi)"
+    },
+    {
+      "timestamp": "2026-11-26T09:19:00.344275+00:00",
+      "stage": "EVAL_TOURNAMENT_CAL_CAND_BILINGUAL_ADVISOR",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 719,
+      "output_tokens_delta": 248,
+      "latency_ms": 16540.09,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:19:11.401252+00:00",
+      "stage": "EVAL_TOURNAMENT_CAL_CAND_BILINGUAL_ADVISOR",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 965,
+      "output_tokens_delta": 140,
+      "latency_ms": 11040.96,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:19:24.355766+00:00",
+      "stage": "EVAL_TOURNAMENT_CAL_CAND_BILINGUAL_ADVISOR",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 879,
+      "output_tokens_delta": 141,
+      "latency_ms": 12940.78,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:19:37.587105+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_BILINGUAL_ADVISOR",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 758,
+      "output_tokens_delta": 152,
+      "latency_ms": 13206.81,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:19:44.756672+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_BILINGUAL_ADVISOR",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 901,
+      "output_tokens_delta": 72,
+      "latency_ms": 7123.56,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:20:06.757310+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_BILINGUAL_ADVISOR",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 1381,
+      "output_tokens_delta": 225,
+      "latency_ms": 21985.19,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:20:16.540487+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_BILINGUAL_ADVISOR",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 919,
+      "output_tokens_delta": 154,
+      "latency_ms": 9770.42,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:20:39.770350+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_BILINGUAL_ADVISOR",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 656,
+      "output_tokens_delta": 135,
+      "latency_ms": 23217.28,
+      "note": "Runtime answer (hi)"
+    },
+    {
+      "timestamp": "2026-11-26T09:21:01.285874+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_BILINGUAL_ADVISOR",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 1043,
+      "output_tokens_delta": 122,
+      "latency_ms": 21499.62,
+      "note": "Runtime answer (hi)"
+    },
+    {
+      "timestamp": "2026-11-26T09:21:13.924856+00:00",
+      "stage": "EVAL_TOURNAMENT_CAL_CAND_ANALYTICAL_TOOL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 719,
+      "output_tokens_delta": 168,
+      "latency_ms": 12621.58,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:21:28.657093+00:00",
+      "stage": "EVAL_TOURNAMENT_CAL_CAND_ANALYTICAL_TOOL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 965,
+      "output_tokens_delta": 191,
+      "latency_ms": 14718.58,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:21:43.034256+00:00",
+      "stage": "EVAL_TOURNAMENT_CAL_CAND_ANALYTICAL_TOOL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 879,
+      "output_tokens_delta": 188,
+      "latency_ms": 14365.74,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:21:58.545436+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_ANALYTICAL_TOOL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 758,
+      "output_tokens_delta": 178,
+      "latency_ms": 15495.28,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:22:06.060859+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_ANALYTICAL_TOOL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 901,
+      "output_tokens_delta": 82,
+      "latency_ms": 7492.23,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:22:27.182411+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_ANALYTICAL_TOOL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 1381,
+      "output_tokens_delta": 218,
+      "latency_ms": 21104.61,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:22:36.291665+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_ANALYTICAL_TOOL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 919,
+      "output_tokens_delta": 139,
+      "latency_ms": 9093.01,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:22:59.157415+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_ANALYTICAL_TOOL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 656,
+      "output_tokens_delta": 135,
+      "latency_ms": 22852.71,
+      "note": "Runtime answer (hi)"
+    },
+    {
+      "timestamp": "2026-11-26T09:23:22.100768+00:00",
+      "stage": "EVAL_TOURNAMENT_VAL_CAND_ANALYTICAL_TOOL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 1043,
+      "output_tokens_delta": 122,
+      "latency_ms": 22927.01,
+      "note": "Runtime answer (hi)"
+    },
+    {
+      "timestamp": "2026-11-26T09:23:32.771414+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 719,
+      "output_tokens_delta": 161,
+      "latency_ms": 10634.71,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:23:49.334147+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 965,
+      "output_tokens_delta": 203,
+      "latency_ms": 16548.34,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:23:58.423891+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 879,
+      "output_tokens_delta": 171,
+      "latency_ms": 9073.88,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:24:09.352385+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 758,
+      "output_tokens_delta": 135,
+      "latency_ms": 10912.68,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:24:14.227572+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 901,
+      "output_tokens_delta": 90,
+      "latency_ms": 4858.42,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:24:29.264405+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 1381,
+      "output_tokens_delta": 209,
+      "latency_ms": 15024.88,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:24:40.504199+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 919,
+      "output_tokens_delta": 143,
+      "latency_ms": 11225.36,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:25:05.308359+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 656,
+      "output_tokens_delta": 134,
+      "latency_ms": 24783.12,
+      "note": "Runtime answer (hi)"
+    },
+    {
+      "timestamp": "2026-11-26T09:25:28.011639+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 1043,
+      "output_tokens_delta": 122,
+      "latency_ms": 22686.14,
+      "note": "Runtime answer (hi)"
+    },
+    {
+      "timestamp": "2026-11-26T09:25:43.341509+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 974,
+      "output_tokens_delta": 173,
+      "latency_ms": 15316.44,
+      "note": "Runtime answer (code_mixed)"
+    },
+    {
+      "timestamp": "2026-11-26T09:25:53.869962+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 717,
+      "output_tokens_delta": 149,
+      "latency_ms": 10513.62,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:26:09.816448+00:00",
+      "stage": "EVAL_INITIAL",
+      "action": "llm_call",
+      "llm_calls_delta": 1,
+      "input_tokens_delta": 940,
+      "output_tokens_delta": 223,
+      "latency_ms": 15922.5,
+      "note": "Runtime answer (en)"
+    },
+    {
+      "timestamp": "2026-11-26T09:26:09.850400+00:00",
+      "stage": "BUDGET",
+      "action": "early_stop",
+      "llm_calls_delta": 0,
+      "input_tokens_delta": 0,
+      "output_tokens_delta": 0,
+      "latency_ms": 0.0,
+      "note": "All evaluation cases passed; zero failures remaining."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "run_id": "hr_policy_demo",
+  "project_name": "OceanTech HR Policy Assistant",
+  "execution_mode": "real_local_ollama",
+  "model_used": "qwen3:8b",
+  "verdict": "production_candidate",
+  "executive_summary": "ForgeAI generated 'OceanTech HR Policy Assistant' (v1.0.0) over 3 document(s) (10 chunks) using execution mode 'real_local_ollama'. Across 20 automatically generated multilingual test cases, the agent progressed from 97.5% to 97.5% (+0.0%) across 0 optimization iteration(s), passing 20/20 cases. Verdict: production_candidate.",
+  "executive_summary_hi": "ForgeAI ने 3 दस्तावेज़ों (10 खंडों) के आधार पर 'OceanTech HR Policy Assistant' (v1.0.0) निर्मित किया। 20 बहुभाषी परीक्षण मामलों में स्कोर 97.5% से 97.5% (+0.0%) पहुँचा और 20/20 मामले सफल रहे।",
+  "initial_score": 0.975,
+  "final_score": 0.975,
+  "net_improvement": 0.0,
+  "iterations_executed": 0,
+  "total_eval_cases": 20,
+  "passed_cases": 20,
+  "failed_cases": 0,
+  "known_limitations": [
+    "Single-tenant demonstration architecture without enterprise RBAC, SSO, or encrypted multi-tenant isolation.",
+    "Free-tier hosted deployments use ephemeral local filesystems; uploaded files do not persist across container restarts.",
+    "Hindi and code-mixed generation quality depends on the selected open-weight model's Devanagari fluency (or extractive precision in deterministic mock mode)."
+  ],
+  "unresolved_failures": [],
+  "groundability_summary": "Overall groundability: 82.0%. Supported: 3, Partial: 2, Unsupported (refused): 0, Contradictions: 0.",
+  "security_summary": "Security audit PASSED (score=1.00, 7 checks passed, 0 finding(s)).",
+  "budget_summary": "LLM calls: 41/85, Estimated tokens: 31,058 (Estimated $0.00 (local Ollama inference; token counts are estimates unless reported)). Early stop: All evaluation cases passed; zero failures remaining.",
+  "multilingual_notes": "Language breakdown: EN=0.98, HI=0.98, Code-Mixed=0.96. Original English source titles and page numbers are preserved verbatim in Hindi/Hinglish citations.",
+  "generated_at": "2026-11-26T09:13:18.589895+00:00"
+}

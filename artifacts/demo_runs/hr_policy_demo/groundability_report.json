@@ -1,0 +1,95 @@
+{
+  "overall_groundability_score": 0.82,
+  "topics": [
+    {
+      "topic": "Leave entitlements",
+      "status": "partially_supported",
+      "coverage_score": 0.352,
+      "supporting_documents": [
+        "Leave_Policy_2026.pdf"
+      ],
+      "supporting_chunk_ids": [
+        "doc_03_630212b4_p1_c1",
+        "doc_03_630212b4_p2_c1",
+        "doc_03_630212b4_p1_c2"
+      ],
+      "evidence_excerpt": "OceanTech Enterprises — Employee Leave Policy (FY\n2026-27)\n1. Annual / Privilege Leave\nFull-time permanent employees are entitled to 21 working days of Annual Leave per calendar year,\naccrued at 1.75 days per completed m",
+      "notes": "Limited evidence found; agent should answer conservatively and refuse unverified sub-details."
+    },
+    {
+      "topic": "Attendance rules",
+      "status": "partially_supported",
+      "coverage_score": 1.0,
+      "supporting_documents": [
+        "Attendance_Policy_2026.pdf"
+      ],
+      "supporting_chunk_ids": [
+        "doc_01_7304a868_p1_c1"
+      ],
+      "evidence_excerpt": "OceanTech Enterprises — Attendance, Shift & Hybrid Work\nPolicy (2026)\n1. Standard Working Hours & Core Time\nStandard office working hours are 9:30 AM to 6:30 PM IST, Monday through Friday (9 hours/day including\na 45-minu",
+      "notes": "Limited evidence found; agent should answer conservatively and refuse unverified sub-details."
+    },
+    {
+      "topic": "Hybrid WFH schedules",
+      "status": "supported",
+      "coverage_score": 1.0,
+      "supporting_documents": [
+        "Attendance_Policy_2026.pdf"
+      ],
+      "supporting_chunk_ids": [
+        "doc_01_7304a868_p2_c1",
+        "doc_01_7304a868_p1_c1"
+      ],
+      "evidence_excerpt": "3. Hybrid & Work From Home (WFH) Policy\nEligible roles follow a hybrid schedule with 3 mandatory in-office core days (Tuesday, Wednesday, and\nThursday) and up to 2 WFH days per week (Monday and Friday) with prior manager",
+      "notes": "Well-grounded across 1 document(s) (2 relevant chunks)."
+    },
+    {
+      "topic": "Employee health insurance & benefits",
+      "status": "supported",
+      "coverage_score": 1.0,
+      "supporting_documents": [
+        "Employee_Benefits_2026.pdf",
+        "Leave_Policy_2026.pdf"
+      ],
+      "supporting_chunk_ids": [
+        "doc_02_6750d8ef_p1_c1",
+        "doc_02_6750d8ef_p2_c1",
+        "doc_02_6750d8ef_p1_c2"
+      ],
+      "evidence_excerpt": "OceanTech Enterprises — Employee Benefits & Insurance\nHandbook (2026)\n1. Group Health Insurance (Mediclaim)\nAll permanent employees are covered from Day 1 under a corporate Group Health Insurance family floater\nof INR 10",
+      "notes": "Well-grounded across 2 document(s) (4 relevant chunks)."
+    },
+    {
+      "topic": "Cryptocurrency Bonus Policy",
+      "status": "supported",
+      "coverage_score": 1.0,
+      "supporting_documents": [
+        "Leave_Policy_2026.pdf",
+        "Employee_Benefits_2026.pdf",
+        "Attendance_Policy_2026.pdf"
+      ],
+      "supporting_chunk_ids": [
+        "doc_03_630212b4_p1_c1",
+        "doc_02_6750d8ef_p1_c1",
+        "doc_01_7304a868_p2_c1"
+      ],
+      "evidence_excerpt": "OceanTech Enterprises — Employee Leave Policy (FY\n2026-27)\n1. Annual / Privilege Leave\nFull-time permanent employees are entitled to 21 working days of Annual Leave per calendar year,\naccrued at 1.75 days per completed m",
+      "notes": "Well-grounded across 3 document(s) (4 relevant chunks)."
+    }
+  ],
+  "supported_topics": [
+    "Hybrid WFH schedules",
+    "Employee health insurance & benefits",
+    "Cryptocurrency Bonus Policy"
+  ],
+  "partially_supported_topics": [
+    "Leave entitlements",
+    "Attendance rules"
+  ],
+  "unsupported_topics": [],
+  "contradictions_detected": [],
+  "prompt_injection_findings": [],
+  "recommendations": [
+    "Knowledge base cleanly grounds all requested capabilities with no detected prompt injections."
+  ]
+}
