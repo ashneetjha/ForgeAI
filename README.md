@@ -4,6 +4,14 @@
 
 > Built for the **Ocean AI — Junior GenAI Engineer Campus Recruitment Assessment**, implementing **all 9 mandatory requirements (M1–M9)** and **all 5 optional stretch goals (S1–S5)** with **zero paid API dependencies**.
 
+## Live Free-Tier Deployment (Render)
+- **Live Dashboard (Frontend Static Site)**: https://forgeai-frontend-p9k6.onrender.com
+- **Live API & Swagger Docs (Backend Web Service)**: https://forgeai-backend-vvh0.onrender.com/docs
+- **Health Check**: https://forgeai-backend-vvh0.onrender.com/api/health
+- **GitHub Repository**: https://github.com/ashneetjha/ForgeAI
+
+> Note: Free-tier backend services spin down after 15 minutes of inactivity (~25–35s cold start). Both committed real-Ollama (`qwen3:8b`) demonstration runs load immediately with zero API keys.
+
 ---
 
 ## Key Highlights
