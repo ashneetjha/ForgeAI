@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+/* Semantic Design Tokens — ForgeAI Light & Dark Palettes with system-first color-scheme mapping */
+:root {
+  color-scheme: light dark;
+  --bg-page: #F7F8FC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-secondary: #EEF1F7;
+  --text-primary: #172033;
+  --text-secondary: #65728A;
+  --accent-primary: #5146E5;
+  --accent-primary-soft: rgba(81, 70, 229, 0.10);
+  --accent-secondary: #0F9488;
+  --accent-secondary-soft: rgba(15, 148, 136, 0.11);
+  --status-warning: #D97706;
+  --status-warning-soft: rgba(217, 119, 6, 0.12);
+  --status-error: #DC5252;
+  --status-error-soft: rgba(220, 82, 82, 0.12);
+  --border-subtle: #E2E7F0;
+  --shadow-card: 0 1px 2px rgba(23, 32, 51, 0.04), 0 4px 14px rgba(23, 32, 51, 0.04);
+  --gradient-hero: radial-gradient(circle at top right, rgba(81, 70, 229, 0.09), transparent 55%),
+    radial-gradient(circle at bottom left, rgba(15, 148, 136, 0.08), transparent 55%);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-page: #0B1020;
+    --bg-surface: #111A2B;
+    --bg-surface-secondary: #19253A;
+    --text-primary: #EDF2FC;
+    --text-secondary: #A0AEC4;
+    --accent-primary: #9A92FF;
+    --accent-primary-soft: rgba(154, 146, 255, 0.15);
+    --accent-secondary: #2DD4BF;
+    --accent-secondary-soft: rgba(45, 212, 191, 0.14);
+    --status-warning: #FBBF24;
+    --status-warning-soft: rgba(251, 191, 36, 0.14);
+    --status-error: #FB7185;
+    --status-error-soft: rgba(251, 113, 133, 0.15);
+    --border-subtle: #29364C;
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(0, 0, 0, 0.22);
+    --gradient-hero: radial-gradient(circle at top right, rgba(154, 146, 255, 0.14), transparent 55%),
+      radial-gradient(circle at bottom left, rgba(45, 212, 191, 0.10), transparent 55%);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #0B1020;
+  --bg-surface: #111A2B;
+  --bg-surface-secondary: #19253A;
+  --text-primary: #EDF2FC;
+  --text-secondary: #A0AEC4;
+  --accent-primary: #9A92FF;
+  --accent-primary-soft: rgba(154, 146, 255, 0.15);
+  --accent-secondary: #2DD4BF;
+  --accent-secondary-soft: rgba(45, 212, 191, 0.14);
+  --status-warning: #FBBF24;
+  --status-warning-soft: rgba(251, 191, 36, 0.14);
+  --status-error: #FB7185;
+  --status-error-soft: rgba(251, 113, 133, 0.15);
+  --border-subtle: #29364C;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(0, 0, 0, 0.22);
+  --gradient-hero: radial-gradient(circle at top right, rgba(154, 146, 255, 0.14), transparent 55%),
+    radial-gradient(circle at bottom left, rgba(45, 212, 191, 0.10), transparent 55%);
+}
+
+html {
+  font-family: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  overflow-x: clip;
+}
+
+html[lang="hi"] {
+  font-family: "Noto Sans Devanagari", "Inter", system-ui, -apple-system, sans-serif;
+  line-height: 1.68;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  background-image: var(--gradient-hero);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+code, pre, .font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  border-radius: 0.875rem;
+}
+
+.surface-subtle {
+  background-color: var(--bg-surface-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+}
+
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border-radius: 0.75rem;
+}
+
+.table-wrapper:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+.table-wrapper table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.table-wrapper thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background-color: var(--bg-surface-secondary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
