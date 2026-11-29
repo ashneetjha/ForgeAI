@@ -1,4 +1,8 @@
-# ForgeAI — Demonstrations & 5–7 Minute Video Presentation Script
+# ForgeAI — Demonstrations & Recorded Presentation
+
+- **Recorded Project Demo Video (Google Drive)**: https://drive.google.com/file/d/1CWQFOy-Q4MBtc15jcbQuMMKiV5bFui5H/view?usp=sharing
+- **Live Hosted Dashboard**: https://forgeai-frontend-p9k6.onrender.com
+- **Live Backend API**: https://forgeai-backend-vvh0.onrender.com/docs
 
 ## Committed End-to-End Demonstrations
 
